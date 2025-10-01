@@ -51,7 +51,7 @@ function RegistrationForm() {
 
     return (
         <form onSubmit={handleSubmit}>
-            <h2>Course Registration Form</h2>
+            <h2>Course Registration System</h2>
             {isSubmitted && Object.keys(errors).length === 0 && (
                 <>
                     <p className="success-message">Registration Successful!</p>
